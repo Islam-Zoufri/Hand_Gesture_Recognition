@@ -173,8 +173,3 @@ Les matrices de confusion et le tableau comparatif sont disponibles dans le doss
 - Filtre gaussien : 5 × 5.
 - Noyau morphologique : 3 × 3.
 
-## 9. Dépôt GitHub
-
-Code source et résultats expérimentaux :
-
-https://github.com/Islam-Zoufri/Hand_Gesture_Recognition
