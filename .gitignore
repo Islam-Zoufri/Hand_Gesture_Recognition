@@ -1,0 +1,30 @@
+
+# Environnement virtuel
+venv/
+env/
+
+# Fichiers Python temporaires
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Dataset privé
+dataset/
+
+# Modèles entraînés
+models/
+*.joblib
+*.pkl
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Configuration des éditeurs
+.vscode/
+.idea/
+
+# Environnements et caches
+.ipynb_checkpoints/
+.pytest_cache/
